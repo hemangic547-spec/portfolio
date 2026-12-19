@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="ai-title">
+  <title id="ai-title">AI for Good – AI in Disaster Management illustration</title>
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f1ff"/>
+      <stop offset="100%" stop-color="#e3deff"/>
+    </linearGradient>
+    <radialGradient id="ai-pulse" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6254cc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6254cc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ai-bg)"/>
+  <!-- Radar rings -->
+  <circle cx="240" cy="184" r="142" fill="url(#ai-pulse)"/>
+  <circle cx="240" cy="184" r="128" fill="none" stroke="#0f2147" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="240" cy="184" r="88" fill="none" stroke="#6254cc" stroke-opacity="0.28" stroke-width="1.8"/>
+  <circle cx="240" cy="184" r="48" fill="none" stroke="#0f2147" stroke-opacity="0.32" stroke-width="2"/>
+  <!-- Radar sweep -->
+  <path d="M240 184 L328 112 A116 116 0 0 1 356 184 Z" fill="#6254cc" opacity="0.22"/>
+  <!-- Center shield/beacon -->
+  <circle cx="240" cy="184" r="24" fill="#0f2147"/>
+  <path d="M240 171 L251 176 V185 C251 192 246 196.5 240 199 C234 196.5 229 192 229 185 V176 Z" fill="#ffffff"/>
+  <circle cx="240" cy="184" r="4" fill="#6254cc"/>
+  <!-- Signal nodes -->
+  <line x1="240" y1="184" x2="174" y2="122" stroke="#0f2147" stroke-opacity="0.25" stroke-width="1.5"/>
+  <line x1="240" y1="184" x2="314" y2="132" stroke="#6254cc" stroke-opacity="0.4" stroke-width="1.5"/>
+  <line x1="240" y1="184" x2="292" y2="254" stroke="#0f2147" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="174" cy="122" r="9" fill="#ffffff" stroke="#0f2147" stroke-width="2.5"/>
+  <circle cx="314" cy="132" r="9" fill="#6254cc" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="292" cy="254" r="8" fill="#0f2147" stroke="#ffffff" stroke-width="2.5"/>
+  <!-- Early warning status card -->
+  <g transform="translate(402, 74)">
+    <rect width="184" height="212" rx="18" fill="#ffffff" stroke="#0f2147" stroke-opacity="0.1" stroke-width="1.5"/>
+    <rect x="20" y="24" width="60" height="20" rx="10" fill="#edeaff"/>
+    <circle cx="32" cy="34" r="4" fill="#6254cc"/>
+    <rect x="42" y="31" width="28" height="6" rx="3" fill="#0f2147" opacity="0.8"/>
+
+    <!-- Signal waveform -->
+    <polyline points="20,98 46,98 58,72 72,118 86,84 102,98 134,98 144,82 154,104 164,98" fill="none" stroke="#6254cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="20" y1="128" x2="164" y2="128" stroke="#edeaff" stroke-width="2"/>
+
+    <!-- Response metric bars -->
+    <rect x="20" y="148" width="96" height="8" rx="4" fill="#0f2147" opacity="0.85"/>
+    <rect x="20" y="164" width="144" height="7" rx="3.5" fill="#edeaff"/>
+    <rect x="20" y="164" width="112" height="7" rx="3.5" fill="#6254cc"/>
+    <rect x="20" y="182" width="128" height="7" rx="3.5" fill="#edeaff"/>
+    <rect x="20" y="182" width="92" height="7" rx="3.5" fill="#0f2147"/>
+  </g>
+</svg>
